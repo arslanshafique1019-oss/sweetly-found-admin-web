@@ -1,0 +1,106 @@
+:root {
+  --color-primary: #7a0d3d;
+  --color-primary-dark: #5c0a2e;
+  --color-primary-light: #a3164f;
+  --color-blush: #f7eff2;
+  --color-blush-dark: #f0dde3;
+  --color-bg: #f8f9fa;
+  --color-card: #ffffff;
+  --color-border: #e9eaec;
+  --color-border-strong: #dfe1e4;
+  --color-text: #191c1d;
+  --color-text-muted: #6b7280;
+  --color-text-faint: #9aa0a6;
+  --color-success: #16a34a;
+  --color-success-bg: #e8f7ee;
+  --color-warning: #ea580c;
+  --color-warning-bg: #fdf1e8;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fde9e9;
+  --color-info: #2563eb;
+  --color-info-bg: #e9f0fe;
+  --color-pending-bg: #fef3c7;
+  --color-pending-text: #92400e;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(20, 12, 16, 0.04);
+  --shadow-md: 0 4px 16px rgba(20, 12, 16, 0.06);
+  --shadow-lg: 0 12px 32px rgba(20, 12, 16, 0.12);
+
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
